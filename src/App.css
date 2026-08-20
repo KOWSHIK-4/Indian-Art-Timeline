@@ -1,0 +1,32 @@
+.timeline-section{
+  padding:0 0 40px;
+  background:var(--bg-primary);
+  position:relative;
+}
+.timeline-section::before{
+  content:'';position:absolute;top:0;left:0;right:0;
+  height:300px;
+  background:linear-gradient(180deg,
+    rgba(36,21,22,0.08) 0%,
+    rgba(201,164,92,0.015) 35%,
+    transparent 100%);
+  pointer-events:none;z-index:0;
+}
+.section-ornament{
+  display:flex;align-items:center;justify-content:center;
+  gap:14px;padding:40px 24px 8px;
+}
+.ornament-line{
+  width:70px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--gold-dark),transparent);
+  opacity:0.35;
+}
+.ornament-diamond{
+  width:7px;height:7px;
+  background:var(--gold-dark);
+  transform:rotate(45deg);
+  opacity:0.4;
+}
+@media(max-width:768px){
+  .timeline-section{padding:0 0 30px}
+}
